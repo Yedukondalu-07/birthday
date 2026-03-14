@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Doctor</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(135deg,#c2f0ff,#ffffff);
+overflow-x:hidden;
+}
+
+header{
+background:#0a4f7a;
+color:white;
+padding:30px;
+}
+
+h1{
+font-size:45px;
+}
+
+.container{
+padding:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+margin:auto;
+width:60%;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+img{
+width:200px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.message{
+font-size:20px;
+color:#444;
+}
+
+.balloon{
+position:absolute;
+bottom:-150px;
+width:40px;
+height:60px;
+border-radius:50%;
+animation:float 8s infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh) rotate(360deg);
+}
+}
+
+footer{
+margin-top:40px;
+background:#0a4f7a;
+color:white;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🎉 Many More Happy Returns of the day🎉</h1>
+<h4>Dr. Kaveri Meda 🩺<h4/>
+<p>Celebrate your Wonderful day with full of joy and happiness</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Best Wishes!</h2>
+
+<p class="message">
+Dear Doctor,<br><br>
+Happy Birthday to a future doctor! 🩺 Study hard, save lives, and don’t forget to prescribe yourself some cake today! 🎂<br><br>
+Please remember to save some love and care for me too. I love you so much. ❤️<br><br>
+🎂 Happy Birthday! 🎂
+</p>
+
+</div>
+
+</div>
+
+<footer>
+Made with ❤️ to celebrate an amazing doctor
+</footer>
+
+<script>
+
+/* Confetti */
+
+function createConfetti(){
+
+const confetti=document.createElement("div");
+confetti.classList.add("confetti");
+
+confetti.style.left=Math.random()*100+"vw";
+
+confetti.style.backgroundColor=
+"hsl("+Math.random()*360+",100%,50%)";
+
+confetti.style.animationDuration=
+(Math.random()*3+2)+"s";
+
+document.body.appendChild(confetti);
+
+setTimeout(()=>{confetti.remove();},5000);
+
+}
+
+setInterval(createConfetti,120);
+
+/* Balloons */
+
+for(let i=0;i<10;i++){
+
+let balloon=document.createElement("div");
+balloon.classList.add("balloon");
+
+balloon.style.left=Math.random()*100+"vw";
+balloon.style.background=
+"hsl("+Math.random()*360+",80%,60%)";
+
+balloon.style.animationDuration=
+(5+Math.random()*5)+"s";
+
+document.body.appendChild(balloon);
+
+}
+
+</script>
+
+</body>
+</html>
